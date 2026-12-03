@@ -1,0 +1,8 @@
+Echo Ses Yankısı ve Siren Sesi Pro Plus; Raspberry Pi OS için geliştirilmiş, sınırsız özel profil desteğine, gerçek zamanlı ses yankı (echo) motoruna ve WAV/MP3 ses dosyası dışa aktarma özelliğine sahip erişilebilir siren sentezleyici uygulamasıdır.
+
+Öne Çıkan Özellikler:
+- Sınırsız siren ve yankı profili oluşturma, güncelleme ve kalıcı olarak saklama
+- Kısa oda, tünel, stadyum ve kanyon yankı ön ayarları ile gecikme ve sönümleme kontrolü
+- Yükselen-Alçalan (Wail), Hızlı Dalgalı (Yelp), Sürekli Yükselen, Sürekli Alçalan ve Çift Tonlu Acil Durum modları
+- Üretilen yankılı siren seslerini belirlenen süre boyunca WAV veya MP3 formatında kaydetme
+- GTK3 arayüzü ve Orca ekran okuyucu ile tam uyumlu erişilebilir kullanım
